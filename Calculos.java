@@ -35,6 +35,8 @@ class Calculos{
                 System.out.println("=======================================================");
                 System.out.println("No vale, ingresa un número válido.");
                 sc.nextLine(); 
+                calculo = 0;
+
                 }
             
 
